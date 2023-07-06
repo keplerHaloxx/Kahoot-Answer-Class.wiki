@@ -135,23 +135,3 @@
     <code>list</code> or <code>None</code>: A list of answers if the question is not a content question, or <code>None</code> if it is a content question.
   </li>
 </ul>
-<h3>
-  <code>format_question_text(text)</code>
-</h3>
-<p>Formats the question text by removing unwanted HTML tags and characters.</p>
-<p>
-  <strong>Parameters:</strong>
-</p>
-<ul>
-  <li>
-    <code>text</code> (str): The question text to be formatted.
-  </li>
-</ul>
-<p>
-  <strong>Returns:</strong>
-</p>
-<ul>
-  <li>
-    <code>str</code>: The formatted question text.
-  </li>
-</ul>
